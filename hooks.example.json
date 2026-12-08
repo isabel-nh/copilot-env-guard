@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "matcher": "*",
+        "command": "node C:/git/isabel-nh/copilot-env-guard/hooks/copilot-env-guard.ts",
+        "timeoutSec": 30
+      }
+    ]
+  }
+}
